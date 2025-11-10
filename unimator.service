@@ -1,0 +1,14 @@
+[Unit]
+Description=Unimator LED Animation Daemon
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/unimator
+ExecStart=/usr/bin/python3 /home/pi/unimator/main.py --led-count 100
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

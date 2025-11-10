@@ -1,0 +1,9 @@
+[project]
+name = "unimator"
+version = "0.1.0"
+description = "WS2812 LED animation daemon for Raspberry Pi 5"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "rpi5-ws2812>=0.1.0",
+]
